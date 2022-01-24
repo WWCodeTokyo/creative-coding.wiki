@@ -12,3 +12,6 @@ Here are links to projects created by our members!
 
 
 ## Tools & Tips
+- https://glitch.com/ A useful platform for collaborative coding and demos
+- https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners How to use GitHub
+- https://processing.org/ A coding framework for visual artists
