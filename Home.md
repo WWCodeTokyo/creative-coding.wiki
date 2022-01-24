@@ -1,8 +1,8 @@
 Welcome to the Women Who Code Tokyo Creative Coding Series. Each session, we'll share a creative prompt to inspire personal projects. Feel free to use whatever language and toolsets you like!
 
 ## Sessions 🗓️ 
-[Session 1: Great Artists Steal (With Permission)](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-1:-%22Great-Artists-Steal-(With-Permission)%22) Jan 26, 2022
-Session 2: TBA
+- [Session 1: Great Artists Steal (With Permission)](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-1:-%22Great-Artists-Steal-(With-Permission)%22) Jan 26, 2022
+- Session 2: TBA
 
 
 ## Member Show and Tell 👯
