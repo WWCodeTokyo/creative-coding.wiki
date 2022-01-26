@@ -25,6 +25,14 @@ Try "remixing" https://glitch.com/~worble or forking https://github.com/hannahco
 - Using a new dictionary
 - Changing the rules of the game
 - Adding randomness
+- Changing the UI
+
+### Word Game Resources
+
+Word Lists
+- https://developer.wordnik.com/
+- https://github.com/wordnik/wordlist
+- https://github.com/hannahcode/wordle/tree/main/src/constants
 
 
 ## Intellectual Property Considerations 👀
