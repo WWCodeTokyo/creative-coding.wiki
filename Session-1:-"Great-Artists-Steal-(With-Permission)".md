@@ -21,7 +21,7 @@ Can you take an existing software idea and "make it into something better" by in
 
 ### If you don't know what to work on:
 
-Try "remixing" https://glitch.com/~worble and changing a feature of the game, such as
+Try "remixing" https://glitch.com/~worble or forking https://github.com/hannahcode/wordle and changing a feature of the game, such as
 - Using a new dictionary
 - Changing the rules of the game
 - Adding randomness
