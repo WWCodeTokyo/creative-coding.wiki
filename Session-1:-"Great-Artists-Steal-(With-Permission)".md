@@ -19,6 +19,13 @@ Can you take an existing software idea and "make it into something better" by in
 - Japanese WORDLE: https://aseruneko.github.io/WORDLEja/
 - Google WORDLE easter egg: https://mashable.com/article/wordle-google-easter-egg
 
+### If you don't know what to work on:
+
+Try "remixing" https://glitch.com/~worble and changing a feature of the game, such as
+- Using a new dictionary
+- Changing the rules of the game
+- Adding randomness
+
 
 ## Intellectual Property Considerations 👀
  Since we bring up the topic of "stealing," we'd also like to address the ethical concerns of intellectual property. Please consider the following when borrowing or using other's work
