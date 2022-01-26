@@ -1,5 +1,6 @@
 Date: Jan 26, 2022, 19:00 JST
 Meetup link: https://www.meetup.com/Women-Who-Code-Tokyo/events/283171428/
+Asynchronous Study: In the [Women Who Code Slack](https://www.womenwhocode.com/signup) #creative-coding channel
 
 # 💭 Creative Prompt 💭
 
