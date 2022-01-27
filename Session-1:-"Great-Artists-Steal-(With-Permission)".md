@@ -44,3 +44,6 @@ Word Lists
 - Is there a power dynamic between the source and the user? E.g. Cultural appropriation, where a dominant culture may take the creative work of a minority group and use it, often without proper context or permission.
 
 There are no simple answers here, but we ask you to be considerate of others and ensure your work is significantly derivative and properly cited. If you have questions, we can help!
+
+### Open Source Information
+- https://choosealicense.com/
