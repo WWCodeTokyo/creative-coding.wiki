@@ -2,7 +2,7 @@ Welcome to the Women Who Code Tokyo Creative Coding Series. Each session, we'll 
 
 ## Sessions 🗓️ 
 - [Session 1: Great Artists Steal (With Permission)](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-1:-%22Great-Artists-Steal-(With-Permission)%22) Jan 26, 2022
-- Session 2: TBA
+- [Session 2: CSS Art](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-2:-CSS-Art) February 22, 2022
 
 
 ## Member Show and Tell 👯
@@ -15,3 +15,4 @@ Here are links to projects created by our members!
 - https://glitch.com/ A useful platform for collaborative coding and demos
 - https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners How to use GitHub
 - https://processing.org/ A coding framework for visual artists
+- https://codepen.io/ A one-page frontend editor with html, css, and javascript
