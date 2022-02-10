@@ -1,2 +1,1 @@
-## Colors of Japan
-
+Here are resources for Creative Coding 
