@@ -1,1 +1,38 @@
-** Coming Soon **
+CSS (Cascading Style Sheets) style the web. But in addition to adorning websites, did you know that pure CSS can be used to create art?
+
+## Examples:
+
+- [UrbanDecay Naked Palette by Anna Lytical](https://codepen.io/theAnnaLytical/pen/jOVMmqZ)
+- [Dutch Baroque Paining in CSS](https://github.com/cyanharlow/purecss-lace)
+- [Ikko Tanaka](https://codepen.io/yuanchuan/pen/MQEeJo)
+- [Responsive CSS Grid](https://codepen.io/andybarefoot/pen/oNjxYYG)
+- 
+
+
+
+# ⭐️ Tonight's goal: Practice making CSS art on [CodePen](https://codepen.io/) ⭐️
+
+We recommend using https://codepen.io/ for fast development, but you are also welcome to use an environment of your choice.
+
+## Recommended Tutorial 🔰 
+
+[A Beginner's Guide to Pure CSS Images](https://medium.com/coding-artist/a-beginners-guide-to-pure-css-images-ef9a5d069dd2)
+
+
+## Additional Resources
+
+### CSS basics
+
+### CSS Art
+- [How to draw circles, triangles, and more with basic CSS](https://www.freecodecamp.org/news/css-shapes-explained-how-to-draw-a-circle-triangle-and-more-using-pure-css/)
+- [How I make CSS Art](https://yosracodes.hashnode.dev/how-i-make-css-art)
+- [Drawing with Code](https://uxdesign.cc/drawing-with-code-716cb0b21b06)
+- Video on [How to Create CSS Art](https://www.youtube.com/watch?v=pGaw-eb-nPM&ab_channel=CodeandDream)
+
+### Guide to colors 🎨 
+- https://www.colorzilla.com/ - Browser plugin for picking colors
+- [HTML Color picker](https://www.w3schools.com/colors/colors_picker.asp)
+- [Traditional Colors of Japan](https://en.wikipedia.org/wiki/Traditional_colors_of_Japan)
+- https://www.colordic.org/w
+- http://kidorakujapan.com/know/others_color.html
+- https://irononamae.web.fc2.com/wa/
