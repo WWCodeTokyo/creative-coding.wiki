@@ -5,8 +5,7 @@ CSS (Cascading Style Sheets) style the web. But in addition to adorning websites
 - [UrbanDecay Naked Palette by Anna Lytical](https://codepen.io/theAnnaLytical/pen/jOVMmqZ)
 - [Dutch Baroque Paining in CSS](https://github.com/cyanharlow/purecss-lace)
 - [Ikko Tanaka](https://codepen.io/yuanchuan/pen/MQEeJo)
-- [Responsive CSS Grid](https://codepen.io/andybarefoot/pen/oNjxYYG)
-- 
+- [Responsive CSS Grid Books](https://codepen.io/andybarefoot/pen/oNjxYYG)
 
 
 
@@ -30,4 +29,4 @@ We recommend using https://codepen.io/ for fast development, but you are also we
 - Video on [How to Create CSS Art](https://www.youtube.com/watch?v=pGaw-eb-nPM&ab_channel=CodeandDream)
 
 ### Guide to colors 🎨 
-[Resources / Colors]()
+[Resources / Colors](https://github.com/WWCodeTokyo/creative-coding/wiki/Resources#color-)
