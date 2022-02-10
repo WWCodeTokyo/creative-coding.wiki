@@ -4,4 +4,4 @@
 
 ## Asynchronous Learning:
 
-💬 [WWCode Slack](https://www.womenwhocode.com/signup) #creative-coding Channel
+💬 [Women Who Code Slack](https://www.womenwhocode.com/signup) #creative-coding Channel
