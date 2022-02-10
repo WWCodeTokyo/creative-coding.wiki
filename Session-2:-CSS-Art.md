@@ -10,7 +10,7 @@ CSS (Cascading Style Sheets) style the web. But in addition to adorning websites
 
 
 
-# ⭐️ Tonight's goal: Practice making CSS art on [CodePen](https://codepen.io/) ⭐️
+# ⭐️ Tonight's goal: Make CSS art on [CodePen](https://codepen.io/)
 
 We recommend using https://codepen.io/ for fast development, but you are also welcome to use an environment of your choice.
 
@@ -30,9 +30,4 @@ We recommend using https://codepen.io/ for fast development, but you are also we
 - Video on [How to Create CSS Art](https://www.youtube.com/watch?v=pGaw-eb-nPM&ab_channel=CodeandDream)
 
 ### Guide to colors 🎨 
-- https://www.colorzilla.com/ - Browser plugin for picking colors
-- [HTML Color picker](https://www.w3schools.com/colors/colors_picker.asp)
-- [Traditional Colors of Japan](https://en.wikipedia.org/wiki/Traditional_colors_of_Japan)
-- https://www.colordic.org/w
-- http://kidorakujapan.com/know/others_color.html
-- https://irononamae.web.fc2.com/wa/
+[Resources / Colors]()
