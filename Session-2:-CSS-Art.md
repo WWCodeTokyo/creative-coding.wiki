@@ -21,6 +21,8 @@ We recommend using https://codepen.io/ for fast development, but you are also we
 ## Additional Resources
 
 ### CSS basics
+- https://www.w3schools.com/css/
+- https://developer.mozilla.org/en-US/docs/Web/CSS
 
 ### CSS Art
 - [How to draw circles, triangles, and more with basic CSS](https://www.freecodecamp.org/news/css-shapes-explained-how-to-draw-a-circle-triangle-and-more-using-pure-css/)
