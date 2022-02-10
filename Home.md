@@ -16,3 +16,6 @@ Here are links to projects created by our members!
 - https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners How to use GitHub
 - https://processing.org/ A coding framework for visual artists
 - https://codepen.io/ A one-page frontend editor with html, css, and javascript
+
+## Additional Resources
+Check out our [Resources page here](https://github.com/WWCodeTokyo/creative-coding/wiki/resources).
