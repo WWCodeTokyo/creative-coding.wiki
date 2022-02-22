@@ -39,7 +39,7 @@ We recommend using https://codepen.io/ for fast development, but you are also we
 
 ## Member Showcase
 
-https://codepen.io/nnppc/pen/XWzqPPQ
-https://codepen.io/ania-nakayama/pen/VwrxGjZ
-https://codepen.io/catbacon/pen/PoOpaVx
+- https://codepen.io/nnppc/pen/XWzqPPQ Doreimon
+- https://codepen.io/ania-nakayama/pen/VwrxGjZ Cat
+- https://codepen.io/catbacon/pen/PoOpaVx Kintaro wrestling a Carp by Kuniyoshi
 
