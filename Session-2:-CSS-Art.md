@@ -35,3 +35,11 @@ We recommend using https://codepen.io/ for fast development, but you are also we
 
 ### Guide to colors 🎨 
 [Resources / Colors](https://github.com/WWCodeTokyo/creative-coding/wiki/Resources#color-)
+
+
+## Member Showcase
+
+https://codepen.io/nnppc/pen/XWzqPPQ
+https://codepen.io/ania-nakayama/pen/VwrxGjZ
+https://codepen.io/catbacon/pen/PoOpaVx
+
