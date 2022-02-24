@@ -3,6 +3,7 @@ Welcome to the Women Who Code Tokyo Creative Coding Series. Each session, we'll 
 ## Sessions 🗓️ 
 - [Session 1: Great Artists Steal (With Permission)](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-1:-%22Great-Artists-Steal-(With-Permission)%22) Jan 26, 2022
 - [Session 2: CSS Art](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-2:-CSS-Art) February 22, 2022
+- [Session 3]() April 20, 2022
 
 
 ## Member Show and Tell 👯
