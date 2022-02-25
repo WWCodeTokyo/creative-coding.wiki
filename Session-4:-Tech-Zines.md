@@ -39,7 +39,7 @@ If you're joining us from outside Japan, please adjust as necessary: US Letter f
 ### Advanced supplies:
 - ["Non-photo Blue" pencils](https://www.jetpens.com/blog/The-Best-Non-Photo-Blue-Pencils-and-Pens/pt/339) that are invisible to photocopiers for initial sketches
 - Tracing paper (or [make your own](https://www.youtube.com/watch?v=XsSRTcmnewM&ab_channel=thefrugalcrafterLindsayWeirich))
-- Correction tape for layering on white marks
+- [Correction tape](https://www.muji.com/jp/ja/store/cmdty/detail/4550344302477) for editing, or layering on white marks
 - Washi tape
 - Textural materials like decorative papers, half-tone patterns, 
 
@@ -54,7 +54,7 @@ Stop by your neighborhood Conbini and use the photocopier to make prints. Or sca
 For those of you in Japan, we are lucky to have lots of retro tech like Risographs available to the community. You can also do silk-screen. As these techniques are more advanced, they are beyond the scope of our session, but we're just trying to give you an idea of the possibilities 😊 
 
 - Silk Screen developing and ink available at Uematsu in Shibuya
-- Risograph Studio list [ coming soon ]
+- Risograph: [Hand Saw Press](http://handsawpresstokyo.com/) in Shinagawa
 
 ## Digital Resources
 
