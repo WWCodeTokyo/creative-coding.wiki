@@ -9,7 +9,11 @@ The main models are:
 This model is additive, meaning we are adding light-based colors. 
 
 ### [CMYK](https://en.wikipedia.org/wiki/CMYK_color_model): Cyan 🚙 Magenta 💗 Yellow 🌞 blacK (or Key) 🐈‍⬛
-This model is subtractive, meaning we are "taking away" light. It's popularized in the printing world, as using ink in these four color can generate a wide range of colors.
+This model is subtractive, meaning we are "taking away" light. It's popularized in the printing world, as using ink in these four color can generate a wide range of colors. Some software programs use CMYK
+
+### [HSB](https://en.wikipedia.org/wiki/HSL_and_HSV) Hue, Saturation, Brightness (sometimes Lightness or Value)
+
+This model was created in the 1970s by computer graphics researchers to approximate the way the human eye sees color.
 
 ## Web Colors 🎨 
 
@@ -20,6 +24,7 @@ Byte 2: 🟢 Green 00-FF
 Byte 3: 🔵 Blue 00-FF
 
 https://en.wikipedia.org/wiki/Web_colors
+https://processing.org/tutorials/color
 
 https://www.w3schools.com/colors/colors_picker.asp
 
