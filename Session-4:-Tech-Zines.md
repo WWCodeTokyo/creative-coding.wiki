@@ -1,6 +1,4 @@
-# Zines
-
-What are Zines?
+# 1. What are Zines?
 
 Zines, short for "magazines" are simple booklets of imagery or comics and printed for distribution. The printing is often low-cost, swapping glossy magazine pages for black-and-white photocopy or inkjet printing. More art-grade Zines may be printed via silkscreen or [Risograph](https://en.wikipedia.org/wiki/Risograph).
 
@@ -19,7 +17,16 @@ Zines have roots in Punk Rock and Art culture, but recently have become a tool t
 Also, given our Network is based in Tokyo, we must nod to the influence of Manga in educational materials. Ai Minatogawa (湊川 あい) created the illustrations behind [a series of books on software and technology](https://www.amazon.co.jp/-/en/%E6%B9%8A%E5%B7%9D-%E3%81%82%E3%81%84/e/B01N8OK2UW?ref_=dbs_p_ebk_r00_abau_000000).
 
 
+# 2. Concept
 
+What are you trying to teach? What's your message?
+
+[ COMING SOON ]
+
+
+# 3. Crafting
+
+Now that you have your idea, how to you make it?
 
 ## Physical Resources
 
@@ -53,7 +60,7 @@ Stop by your neighborhood Conbini and use the photocopier to make prints. Or sca
 
 For those of you in Japan, we are lucky to have lots of retro tech like Risographs available to the community. You can also do silk-screen. As these techniques are more advanced, they are beyond the scope of our session, but we're just trying to give you an idea of the possibilities 😊 
 
-- Silk Screen developing and ink available at Uematsu in Shibuya
+- Silk Screen developing and ink available at [Uematsu](https://e-uematsu.co.jp/) in Shibuya
 - Risograph: [Hand Saw Press](http://handsawpresstokyo.com/) in Shinagawa
 
 ## Digital Resources
@@ -64,3 +71,6 @@ Prefer to work digitally? Here are our recommendations for digital Zine creation
 - Use [Canva.com](https://www.notion.so/wwcode/Zines-833f018194ac4ea0b70926a3d05172b6#732d41806c6a4d0390b7e3516ee31e56)'s free comic templates
 - Try [Pixton](https://app.pixton.com/#/) (paid product with a free 7-day trial)
 
+# 4. Sharing
+
+Now the most important part! Share your work with the world. Tell us what you made and we can share within our community 😄 
