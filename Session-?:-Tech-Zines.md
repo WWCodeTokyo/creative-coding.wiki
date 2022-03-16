@@ -1,3 +1,5 @@
+# ⚠️ Moved to [GitBook](https://ann-kilzer-kiruz.gitbook.io/creative-coding-study-session/sessions/session-5-tech-zines)
+
 # 1. What are Zines?
 
 Zines, short for "magazines" are simple booklets of imagery or comics and printed for distribution. The printing is often low-cost, swapping glossy magazine pages for black-and-white photocopy or inkjet printing. More art-grade Zines may be printed via silkscreen or [Risograph](https://en.wikipedia.org/wiki/Risograph).
