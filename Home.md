@@ -1,3 +1,6 @@
+# This wiki has moved to [GitBook](https://ann-kilzer-kiruz.gitbook.io/creative-coding-study-session/)
+
+
 Welcome to the Women Who Code Tokyo Creative Coding Series. Each session, we'll share a creative prompt to inspire personal projects. Feel free to use whatever language and toolsets you like!
 
 ## Sessions 🗓️ 
