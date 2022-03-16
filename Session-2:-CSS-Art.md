@@ -1,3 +1,5 @@
+# ⚠️ This wiki has moved to [GitBook](https://ann-kilzer-kiruz.gitbook.io/creative-coding-study-session/) ⚠️ 
+
 CSS (Cascading Style Sheets) style the web. But in addition to adorning websites, did you know that pure CSS can be used to create art?
 
 ## Examples:
