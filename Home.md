@@ -6,8 +6,8 @@ Welcome to the Women Who Code Tokyo Creative Coding Series. Each session, we'll 
 ## Sessions 🗓️ 
 - [Session 1: Great Artists Steal (With Permission)](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-1:-%22Great-Artists-Steal-(With-Permission)%22) Jan 26, 2022
 - [Session 2: CSS Art](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-2:-CSS-Art) February 22, 2022
-- [Session 3: Processing](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-3:-Processing) April 20, 2022
-- [Session 4: Tech Zines](https://github.com/WWCodeTokyo/creative-coding/wiki/Session-4:-Tech-Zines) May TBD
+- Session 3: TBD
+- Session 4 May TBD
 - Session 5: ??? June TBD
 - Session 6: Emoji July TBD
 
